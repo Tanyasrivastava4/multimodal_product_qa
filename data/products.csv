@@ -1,0 +1,5 @@
+name,price,eco_friendly,image_path
+Blue Shirt,45,True,data/images/product_0.png
+Red Shirt,30,False,data/images/product_1.png
+Green Shirt,50,True,data/images/product_2.png
+Yellow Pants,60,False,data/images/product_3.png

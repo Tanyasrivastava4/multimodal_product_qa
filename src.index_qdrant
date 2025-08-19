@@ -1,0 +1,17 @@
+from qdrant_client import QdrantClient
+import os
+
+client = QdrantClient(
+    url=os.getenv("QDRANT_URL"),
+    api_key=os.getenv("QDRANT_API_KEY")
+)
+
+client.recreate_collection(
+    collection_name="products_multimodal",
+    vectors_config={
+        "image_vector": {"size": 512, "distance": "Cosine"},
+        "text_vector": {"size": 384, "distance": "Cosine"},
+    }
+)
+
+# Load dataset and upload embeddings here...
